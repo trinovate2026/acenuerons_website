@@ -41,6 +41,16 @@ export default function SolutionsPage() {
             <Reveal variant="flip" stagger className="kv card tilt" style={{ padding: 28 }}>
               <p><strong>The situation</strong>{s.situation}</p>
               <p><strong>Our approach</strong>{s.approach}</p>
+              {s.covers ? (
+                <div>
+                  <strong className="sol-covers-label">What we cover</strong>
+                  <div className="ind-tags">
+                    {s.covers.map((c) => (
+                      <span key={c}>{c}</span>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
               <p>
                 <strong>Practices involved</strong>
                 {s.practices.map((name, j) => (
