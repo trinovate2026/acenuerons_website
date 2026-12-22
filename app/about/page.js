@@ -1,10 +1,9 @@
-import Link from 'next/link';
 import PageHero from '@/components/PageHero';
 import Reveal from '@/components/Reveal';
 import PrincipleIcon from '@/components/PrincipleIcon';
 import JsonLd from '@/components/JsonLd';
 import { pageMetadata, breadcrumbJsonLd, webPageJsonLd, orgRef } from '@/lib/seo';
-import { about, site, cta } from '@/lib/site';
+import { about, site } from '@/lib/site';
 
 export const metadata = pageMetadata('about');
 
@@ -96,7 +95,6 @@ export default function AboutPage() {
             <p className="eyebrow">Why work with us</p>
             <h2 className="h2 h2-sm">Why Work With Us?</h2>
             <p className="lead">Five reasons organizations choose ACENEURONS as their engineering partner.</p>
-            <Link href={cta.href} className="btn btn-primary mt-24">{cta.label}</Link>
           </Reveal>
           <Reveal variant="up" stagger as="ul" className="pr-list">
             {about.whyWorkWithUs.map((w) => (
