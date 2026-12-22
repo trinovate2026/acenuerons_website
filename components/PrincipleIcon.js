@@ -1,5 +1,6 @@
 // Small stroke icons used on the Home page (Who we are principles, Technology ecosystem groups).
 const PATHS = {
+  umbrella: '<path d="M3 12a9 9 0 0 1 18 0z"/><path d="M12 12v6.5a2 2 0 0 0 4 0"/><path d="M12 3v0"/>',
   star: '<path d="M12 3l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 2.8 1.1-6.1-4.5-4.3 6.1-.8z"/>',
   clip: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/>',
   rocket: '<path d="M12 15l-3-3c1.5-5 4.5-8 10-9-.5 5.5-4 8.5-7 12z"/><path d="M9 12H5l2.5-3.5H11M12 15v4l3.5-2.5V13"/><circle cx="15" cy="9" r="1.3"/>',
