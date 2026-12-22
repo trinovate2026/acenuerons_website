@@ -4,7 +4,7 @@ import Reveal from '@/components/Reveal';
 import JsonLd from '@/components/JsonLd';
 import SolutionArt from '@/components/SolutionArt';
 import { pageMetadata, breadcrumbJsonLd, serviceListJsonLd } from '@/lib/seo';
-import { solutions, practices, cta, pageUrl } from '@/lib/site';
+import { solutions, practices, pageUrl } from '@/lib/site';
 
 export const metadata = pageMetadata('solutions');
 
@@ -61,7 +61,6 @@ export default function SolutionsPage() {
                 ))}
               </p>
               <p><strong>Typical deliverables</strong>{s.deliverables}</p>
-              <p><Link href={cta.href} className="btn btn-primary btn-sm" style={{ marginTop: 6 }}>{cta.label}</Link></p>
             </Reveal>
           </div>
         </section>
