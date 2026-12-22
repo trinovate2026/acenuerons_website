@@ -7,6 +7,13 @@ export default function Footer() {
     <footer>
       <FooterCta />
       <div className="site-footer">
+        <div className="container footer-brand">
+          <strong>{site.shortName}</strong>
+          <span aria-hidden="true">|</span>
+          <span>{site.tagline}</span>
+          <span aria-hidden="true">|</span>
+          <span>Intelligence. Engineering. Security. Delivery.</span>
+        </div>
         <div className="container footer-inner">
           <nav className="footer-nav" aria-label="Footer">
             {footerNav.map((item) => (
@@ -24,7 +31,7 @@ export default function Footer() {
         </div>
         <div className="container footer-inner footer-legal">
           {/* The brief asks not to show a founding year anywhere, so no year here. */}
-          <span>© {site.name} · {site.tagline}</span>
+          <span>© {site.name}</span>
           <nav className="footer-nav" aria-label="Legal">
             {legalNav.map((item) => (
               <Link key={item.href} href={item.href}>

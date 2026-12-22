@@ -166,8 +166,8 @@ export default function TermsPage() {
     <>
       <JsonLd data={breadcrumbJsonLd('terms')} />
       <LegalPage
-        eyebrow="Terms & Conditions"
-        title="Terms of use."
+        eyebrow="Legal"
+        title="Terms of Use"
         lead="The terms that apply when you use the ACENEURONS website."
         sections={sections}
       />
